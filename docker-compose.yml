@@ -1,0 +1,35 @@
+# docker compose up --build   ->  UI on http://localhost:8080, API docs on http://localhost:8000/api/docs
+services:
+  backend:
+    build: ./backend
+    env_file:
+      - path: .env
+        required: false   # without a key the app runs in clearly-labelled demo mode
+    environment:
+      AI_PROVIDER: ${AI_PROVIDER:-auto}
+      DATA_DIR: /data
+      CORS_ORIGINS: http://localhost:8080,http://localhost:5173
+    volumes:
+      - generations:/data   # SQLite job store + generated images survive restarts
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"   # optional: API docs at /api/docs; the UI goes through nginx
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=2).status == 200 else 1)"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 5s
+    stop_grace_period: 15s
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+    restart: unless-stopped
+
+volumes:
+  generations:

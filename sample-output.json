@@ -1,0 +1,218 @@
+{
+  "id": "gen_5254be7e9232b0905d8d",
+  "status": "completed",
+  "input": {
+    "image_url": "https://bildx.ai/samples/assets/roam-front.webp",
+    "product_name": "ROAM Lock 750",
+    "product_description": "A 750 ml insulated steel tumbler with a locking sip lid.",
+    "target_audience": "Commuters, gym users and day hikers",
+    "key_benefits": [
+      "Up to 12 hours cold",
+      "Carry loop",
+      "Locking lid"
+    ],
+    "tone": "Adventurous and practical",
+    "aspect_ratio": "4:5"
+  },
+  "copy": {
+    "headline": "Lock it. Loop it. Go.",
+    "supporting_text": "Stay hydrated on-the-go",
+    "cta": "Explore ROAM",
+    "visual_direction": "Product on rocky outcropping at dawn",
+    "rationale": "The concept fits the adventurous and practical tone of the audience by emphasizing the product's utility and portability.",
+    "typeface_style": "bold_sans",
+    "claims": [
+      {
+        "text": "Up to 12 hours cold",
+        "source": "Up to 12 hours cold"
+      },
+      {
+        "text": "Locking lid",
+        "source": "Locking lid"
+      }
+    ]
+  },
+  "attempts": 3,
+  "created_at": "2026-12-09T05:04:15.791355Z",
+  "completed_at": "2026-12-09T05:04:55.262468Z",
+  "metadata": {
+    "provider": "cloudflare",
+    "demo": false,
+    "text_model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "image_model": "@cf/black-forest-labs/flux-2-dev",
+    "prompt_versions": {
+      "copy": "copy-v3",
+      "scene": "scene-v2",
+      "qa": "qa-v1"
+    },
+    "source_url": "https://bildx.ai/samples/assets/roam-front.webp",
+    "aspect_ratio": "4:5",
+    "created_at": "2026-12-09T05:04:15.791355+00:00",
+    "source": {
+      "url": "https://bildx.ai/samples/assets/roam-front.webp",
+      "final_url": "https://bildx.ai/samples/assets/roam-front.webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 66712,
+      "sha256": "d03641a237fd688d2e808196b9247b41c7d5032c0992565de265bec7e109140d"
+    },
+    "grounding": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "length:headline",
+          "passed": true,
+          "detail": "5/8 words"
+        },
+        {
+          "name": "length:supporting text",
+          "passed": true,
+          "detail": "3/20 words"
+        },
+        {
+          "name": "length:CTA",
+          "passed": true,
+          "detail": "2/4 words"
+        },
+        {
+          "name": "numbers",
+          "passed": true,
+          "detail": "All numbers come from the product facts."
+        },
+        {
+          "name": "qualifiers",
+          "passed": true,
+          "detail": "Qualified claims keep their qualifiers."
+        },
+        {
+          "name": "unsupported_claims",
+          "passed": true,
+          "detail": "No invented discounts, certifications, testimonials or guarantees."
+        },
+        {
+          "name": "conditional_claims",
+          "passed": true,
+          "detail": "Conditional claims keep their conditions."
+        },
+        {
+          "name": "claims_ledger",
+          "passed": true,
+          "detail": "2 cited claim(s) trace back to the product facts."
+        }
+      ],
+      "history": [
+        {
+          "round": 0,
+          "passed": true,
+          "violations": [],
+          "headline": "Lock it. Loop it. Go."
+        }
+      ]
+    },
+    "copy_repairs": 0,
+    "scene_prompt": "Create a photorealistic, editorial-grade commercial photograph for a vertical 4:5 social feed ad,\nin the style of a current premium direct-to-consumer brand campaign.\n\nPRODUCT (from the attached reference image): ROAM Lock 750.\nProduct fidelity is the top priority. Reproduce the exact product shown in the reference image:\nsame silhouette and proportions, same colours and finish, same lid/cap/handle details, and the\nsame printed logo or wordmark in the same position. Do not redesign, relabel, recolour, add or\nremove any part, and do not invent extra products or variants.\n\nSCENE: A serene mountain trail at dawn with a few misty hills in the background. The ROAM Lock 750 tumbler sits on a rocky outcropping, with a few scattered leaves and a small backpack or gym bag nearby. Soft, natural light with a warm color mood.\nConcept: Product on rocky outcropping at dawn. Audience: Commuters, gym users and day hikers. Mood: Adventurous and practical.\n\nCOMPOSITION (a typographic layout will be added later, so this matters)\n- The product is the single hero: tack-sharp, fully visible, upright and grounded with a soft,\n  believable contact shadow. It fills roughly 45-60% of the frame height.\n- Place the product in the RIGHT half of the frame (its centre about two-thirds of the way\n  across) and in the lower two-thirds. Nothing may overlap or crop the product.\n- Keep the LEFT side and the top 36% of the frame as calm negative space: a plain wall,\n  open sky, seamless backdrop or softly out-of-focus background with even tone and very little\n  detail. Do not put props, plants, hands or bright highlights there.\n- Look: modern campaign photography - one clear light direction, gentle highlight roll-off,\n  natural colour with a cohesive palette that complements the product colour, shallow depth\n  of field behind the product, subtle film-like texture. Uncluttered, at most two or three props,\n  kept small and away from the product.\n\nDO NOT include any text, letters, numbers, captions, signage, watermarks, logos or UI elements\nanywhere in the image, except the markings already printed on the product itself.",
+    "qa": {
+      "enabled": true,
+      "rounds": [
+        {
+          "round": 0,
+          "passed": true,
+          "same_product": true,
+          "unwanted_text": false,
+          "copy_area_clear": true,
+          "issues": []
+        }
+      ],
+      "passed": true
+    },
+    "composition": {
+      "size": [
+        1080,
+        1350
+      ],
+      "layout": "top",
+      "copy_column": 0.75,
+      "text_color": "#0e0e0c",
+      "scrim_opacity": 0.0,
+      "min_contrast": {
+        "eyebrow": 17.11,
+        "headline": 17.57,
+        "supporting_text": 17.11,
+        "cta": 5.71,
+        "chips": 7.21
+      },
+      "accent": "#546e3e",
+      "headline_font": "InterTight-800",
+      "chips": [
+        "Carry loop",
+        "Locking lid"
+      ],
+      "demo_label": false
+    },
+    "output": {
+      "format": "png",
+      "bytes": 1877432,
+      "width": 1080,
+      "height": 1350
+    },
+    "timings_s": {
+      "fetch_image": 0.914,
+      "copy": 21.214,
+      "scene": 16.95,
+      "compose": 0.275,
+      "total": 39.469
+    },
+    "completed_at": "2026-12-09T05:04:55.262458+00:00"
+  },
+  "events": [
+    {
+      "at": "2026-12-09T05:04:15.791355+00:00",
+      "status": "pending",
+      "stage": "queued",
+      "message": null
+    },
+    {
+      "at": "2026-12-09T05:04:15.793311+00:00",
+      "status": "processing",
+      "stage": "fetching_image",
+      "message": null
+    },
+    {
+      "at": "2026-12-09T05:04:16.822157+00:00",
+      "status": "processing",
+      "stage": "writing_copy",
+      "message": null
+    },
+    {
+      "at": "2026-12-09T05:04:38.031789+00:00",
+      "status": "processing",
+      "stage": "checking_facts",
+      "message": null
+    },
+    {
+      "at": "2026-12-09T05:04:38.036543+00:00",
+      "status": "processing",
+      "stage": "generating_scene",
+      "message": null
+    },
+    {
+      "at": "2026-12-09T05:04:50.672040+00:00",
+      "status": "processing",
+      "stage": "reviewing_image",
+      "message": null
+    },
+    {
+      "at": "2026-12-09T05:04:54.986087+00:00",
+      "status": "processing",
+      "stage": "composing",
+      "message": null
+    },
+    {
+      "at": "2026-12-09T05:04:55.262470+00:00",
+      "status": "completed",
+      "stage": "done",
+      "message": null
+    }
+  ]
+}

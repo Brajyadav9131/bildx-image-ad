@@ -1,0 +1,14 @@
+.env
+*.env.local
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+.venv/
+venv/
+data/
+.DS_Store
